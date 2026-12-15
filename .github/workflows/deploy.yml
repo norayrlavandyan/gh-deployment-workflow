@@ -7,7 +7,7 @@ on:
     paths:
       - "index.html"
 
-permisions:
+permissions:
   contents: read
   pages: write
   id-token: write
