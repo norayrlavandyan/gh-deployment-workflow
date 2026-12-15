@@ -2,6 +2,8 @@
 
 A simple Continuous Integration and Continuous Deployment (CI/CD) project built with **GitHub Actions** to automatically deploy a static website (`index.html`) to **GitHub Pages**.
 
+Project link: [https://roadmap.sh/projects/github-actions-deployment-workflow](https://roadmap.sh/projects/github-actions-deployment-workflow)
+
 ## Live Demo
 
 View the deployed site at:
